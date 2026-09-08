@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   Atlas Ship Log
+  Version 173
   Created and copyright by Atlas Rand Gaming
   https://www.youtube.com/@atlasrandgaming
   Copyright (c) 2026 Atlas Rand Gaming. All rights reserved.
@@ -157,7 +158,7 @@
             <set_value name="$kind" exact="'dock'"/>
             <set_value name="parent.$at.{$code}" exact="$stopcode"/>
             <set_value name="parent.$label.{$code}" exact="$stopname"/>
-            <set_value name="$blob" exact="$clock + ',' + $code + ',' + '&quot;' + $shipname + '&quot;,' + '&quot;' + $stopname + '&quot;,' + $stopcode + ',' + $vol + ',' + $kind + ',' + if $kind == 'dock' then 1 else 0"/>
+            <set_value name="$blob" exact="$clock + ',' + $code + ',' + '"' + $shipname + '",' + '"' + $stopname + '",' + $stopcode + ',' + $vol + ',' + $kind + ',' + if $kind == 'dock' then 1 else 0"/>
             <set_value name="$key" exact="$clock + '|' + $code + '|' + $kind + '|' + $stopcode"/>
             <do_if value="not md.atlas_ship_log.Hold.$seen.{$key}?">
               <set_value name="md.atlas_ship_log.Hold.$seen.{$key}" exact="1"/>
@@ -229,7 +230,7 @@
             <set_value name="$kind" exact="'leave'"/>
             <remove_value name="parent.$at.{$code}"/>
             <remove_value name="parent.$label.{$code}"/>
-            <set_value name="$blob" exact="$clock + ',' + $code + ',' + '&quot;' + $shipname + '&quot;,' + '&quot;' + $stopname + '&quot;,' + $stopcode + ',' + $vol + ',' + $kind + ',' + if $kind == 'dock' then 1 else 0"/>
+            <set_value name="$blob" exact="$clock + ',' + $code + ',' + '"' + $shipname + '",' + '"' + $stopname + '",' + $stopcode + ',' + $vol + ',' + $kind + ',' + if $kind == 'dock' then 1 else 0"/>
             <set_value name="$key" exact="$clock + '|' + $code + '|' + $kind + '|' + $stopcode"/>
             <do_if value="not md.atlas_ship_log.Hold.$seen.{$key}?">
               <set_value name="md.atlas_ship_log.Hold.$seen.{$key}" exact="1"/>
