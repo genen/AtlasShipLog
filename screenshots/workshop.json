@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/workshop",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ship Log",
+      "hasCanvas": false,
+      "bodyTextLen": 1326,
+      "bodyTextHash": "f5c5d59ad1cfef6214998ba926815cb738f450dd3853b717ad397fa5e3835ae1",
+      "bodyTextPrefix": "SHIP LOG Manifest Source Install SOURCE What ships in the zip Mi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/workshop.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ship Log",
+      "hasCanvas": false,
+      "bodyTextLen": 1326,
+      "bodyTextHash": "f5c5d59ad1cfef6214998ba926815cb738f450dd3853b717ad397fa5e3835ae1",
+      "bodyTextPrefix": "SHIP LOG Manifest Source Install SOURCE What ships in the zip Mi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/workshop-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/workshop.json"
+}

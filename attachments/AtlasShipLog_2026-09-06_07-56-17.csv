@@ -1,0 +1,35 @@
+datetime,ship_id,ship_name,station_name,station_id,cargo_volume,action,docked
+2026-09-06 07:56:32,DEZ-875,"Grouper (Mineral)","BOR Royal Support Quay",CRL-265,2560,dock,1
+2026-09-06 07:56:42,CYR-234,"Plutus (Gas) Sentinel C","HOP Refined Goods Complex II",WDM-312,0,leave,0
+2026-09-06 07:56:48,DEZ-875,"Grouper (Mineral)","BOR Royal Support Quay",CRL-265,0,leave,0
+2026-09-06 07:56:49,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",IOX-848,0,dock,1
+2026-09-06 07:56:55,HLK-051,"Elephant","TEL Solar Power Plant I",GUX-110,0,dock,1
+2026-09-06 07:56:55,PKX-031,"Grouper (Mineral)","BOR Royal Support Quay",CRL-265,2560,dock,1
+2026-09-06 07:57:12,PKX-031,"Grouper (Mineral)","BOR Royal Support Quay",CRL-265,410,leave,0
+2026-09-06 07:57:13,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",IOX-848,4380,leave,0
+2026-09-06 07:57:25,OSS-550,"Hermes Sentinel","HOP Silicon Refinery I",UOE-856,5940,dock,1
+2026-09-06 07:57:29,LJC-439,"Plutus (Mineral) Sentinel","PAR Ore Refinery II",FSN-528,11520,dock,1
+2026-09-06 07:57:30,WOI-138,"Buffalo","Silent Witness I Solar Power Plant I",SBP-785,0,dock,1
+2026-09-06 07:57:42,HLK-051,"Elephant","TEL Solar Power Plant I",GUX-110,50,leave,0
+2026-09-06 07:57:46,NNR-690,"Vulture Vanguard","TEL Plasma Conductor Factory I",EII-551,12080,dock,1
+2026-09-06 07:57:50,OSS-550,"Hermes Sentinel","HOP Silicon Refinery I",UOE-856,0,leave,0
+2026-09-06 07:57:53,LJC-439,"Plutus (Mineral) Sentinel","PAR Ore Refinery II",FSN-528,0,leave,0
+2026-09-06 07:58:10,NNR-690,"Vulture Vanguard","TEL Plasma Conductor Factory I",EII-551,0,leave,0
+2026-09-06 07:58:18,WOI-138,"Buffalo","Silent Witness I Solar Power Plant I",SBP-785,360,leave,0
+2026-09-06 07:58:50,NMK-934,"Demeter Sentinel","Silent Witness I Solar Power Plant I",SBP-785,0,dock,1
+2026-09-06 07:59:01,XNN-817,"Buffalo","Silent Witness I Solar Power Plant I",SBP-785,0,dock,1
+2026-09-06 07:59:09,WGL-897,"Plutus (Mineral) Sentinel C","HOP Silicon Refinery I",UOE-856,10740,dock,1
+2026-09-06 07:59:11,XNN-817,"Buffalo","Silent Witness I Solar Power Plant I",SBP-785,100,leave,0
+2026-09-06 07:59:15,NMK-934,"Demeter Sentinel","Silent Witness I Solar Power Plant I",SBP-785,180,leave,0
+2026-09-06 07:59:34,WGL-897,"Plutus (Mineral) Sentinel C","HOP Silicon Refinery I",UOE-856,3870,leave,0
+2026-09-06 07:59:58,ZPC-303,"Dolphin","ARG Advanced Electronics Factory I",JTT-783,180,dock,1
+2026-09-06 08:00:23,ZPC-303,"Dolphin","ARG Advanced Electronics Factory I",JTT-783,0,leave,0
+2026-09-06 08:00:34,WOI-138,"Buffalo","ARG Silicon Refinery I",EWU-383,360,dock,1
+2026-09-06 08:00:42,NMK-934,"Demeter Sentinel","ARG Ore Refinery I",DJN-132,180,dock,1
+2026-09-06 08:00:47,NKB-405,"Plutus (Mineral) Sentinel","PAR Silicon Refinery I",QLT-594,11520,dock,1
+2026-09-06 08:00:59,NMK-934,"Demeter Sentinel","ARG Ore Refinery I",DJN-132,0,dock,1
+2026-09-06 08:01:11,NKB-405,"Plutus (Mineral) Sentinel","PAR Silicon Refinery I",QLT-594,0,leave,0
+2026-09-06 08:01:13,XNN-817,"Buffalo","ARG Food Ration Factory I",HSX-199,100,dock,1
+2026-09-06 08:01:15,NMK-934,"Demeter Sentinel","ARG Ore Refinery I",DJN-132,0,leave,0
+2026-09-06 08:01:23,TJS-941,"Hermes Sentinel","Heretic's End Headquarters",DOH-594,4380,dock,1
+2026-09-06 08:01:24,WOI-138,"Buffalo","ARG Silicon Refinery I",EWU-383,0,leave,0

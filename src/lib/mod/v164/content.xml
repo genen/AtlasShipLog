@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Atlas Ship Log
+  Created and copyright by Atlas Rand Gaming
+  https://www.youtube.com/@atlasrandgaming
+  Copyright (c) 2026 Atlas Rand Gaming. All rights reserved.
+-->
+<content
+  id="atlas_ship_log"
+  name="Atlas Ship Log"
+  author="Atlas Rand Gaming"
+  version="164"
+  date="2026-09-06"
+  save="0"
+  enabled="1"
+  description="Logs player-owned ship dock and undock events to a CSV file.&#10;Created and copyright Atlas Rand Gaming.&#10;Requires Steam launch option -scriptlogfiles.">
+  <dependency version="700"/>
+  <text language="44" name="Atlas Ship Log" description="Logs player-owned ship dock and undock events to a CSV file.&#10;Created and copyright Atlas Rand Gaming.&#10;Requires Steam launch option -scriptlogfiles." author="Atlas Rand Gaming"/>
+</content>

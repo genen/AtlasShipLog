@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0c0e;
+  --color-surface: #12161a;
+  --color-elevated: #181d23;
+  --color-fg: #e8eaed;
+  --color-muted: #8e96a0;
+  --color-subtle: #6a7380;
+  --color-accent: #9aafc0;
+  --color-accent-fg: #0a0c0e;
+  --color-border: #252b33;
+  --color-xenon: #c45c5c;
+  --color-ok: #7d9b6a;
+
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-display: "IBM Plex Sans Condensed", "IBM Plex Sans", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --shadow-border: 0 0 0 1px rgba(154, 175, 192, 0.14);
+  --shadow-border-hover: 0 0 0 1px rgba(154, 175, 192, 0.32);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --motion-stagger: 40ms;
+  --motion-micro: 80ms;
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+  --motion-medium: 350ms;
+  --motion-slow: 400ms;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.stagger-in > * {
+  animation: rise 480ms var(--ease-smooth-out) both;
+}
+
+.stagger-in > *:nth-child(1) {
+  animation-delay: calc(var(--motion-stagger) * 1);
+}
+.stagger-in > *:nth-child(2) {
+  animation-delay: calc(var(--motion-stagger) * 2);
+}
+.stagger-in > *:nth-child(3) {
+  animation-delay: calc(var(--motion-stagger) * 3);
+}
+.stagger-in > *:nth-child(4) {
+  animation-delay: calc(var(--motion-stagger) * 4);
+}
+.stagger-in > *:nth-child(5) {
+  animation-delay: calc(var(--motion-stagger) * 5);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ledger-rule {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 27px,
+    color-mix(in srgb, var(--color-accent) 12%, transparent) 27px,
+    color-mix(in srgb, var(--color-accent) 12%, transparent) 28px
+  );
+}

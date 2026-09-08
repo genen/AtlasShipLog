@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gamestarts>
+  <gamestart id="custom_budgeted" name="All Paintmods (9.00)">
+    <location galaxy="" sector="cluster_14_sector001_macro"/>
+    <player macro="character_player_custom_f_asi_macro" female="1" name="{1021,102}" money="10000">
+      <inventory>
+        <ware ware="paintmod_0001" amount="10000"/>
+        <ware ware="paintmod_0002" amount="10000"/>
+        <ware ware="paintmod_0003" amount="10000"/>
+        <ware ware="paintmod_0004" amount="10000"/>
+        <ware ware="paintmod_0005" amount="10000"/>
+        <!--<ware ware="paintmod_0006" amount="10000"/> Default Paintmod: Foundation Blue -->
+        <ware ware="paintmod_0007" amount="10000"/>
+        <ware ware="paintmod_0008" amount="10000"/>
+        <ware ware="paintmod_0009" amount="10000"/>
+        <ware ware="paintmod_0010" amount="10000"/>
+        <ware ware="paintmod_0011" amount="10000"/>
+        <ware ware="paintmod_0012" amount="10000"/>
+        <ware ware="paintmod_0013" amount="10000"/>
+        <ware ware="paintmod_0014" amount="10000"/>
+        <ware ware="paintmod_0015" amount="10000"/>
+        <ware ware="paintmod_0016" amount="10000"/>
+        <ware ware="paintmod_0017" amount="10000"/>
+        <ware ware="paintmod_0018" amount="10000"/>
+        <ware ware="paintmod_0019" amount="10000"/>
+        <ware ware="paintmod_0020" amount="10000"/>
+        <ware ware="paintmod_0021" amount="10000"/>
+        <ware ware="paintmod_0022" amount="10000"/>
+        <ware ware="paintmod_0023" amount="10000"/>
+        <ware ware="paintmod_0024" amount="10000"/>
+        <ware ware="paintmod_0025" amount="10000"/>
+        <ware ware="paintmod_0026" amount="10000"/>
+        <ware ware="paintmod_0027" amount="10000"/>
+        <ware ware="paintmod_0028" amount="10000"/>
+        <ware ware="paintmod_0029" amount="10000"/>
+        <ware ware="paintmod_0030" amount="10000"/>
+        <ware ware="paintmod_0031" amount="10000"/>
+        <ware ware="paintmod_0032" amount="10000"/>
+        <ware ware="paintmod_0033" amount="10000"/>
+        <ware ware="paintmod_0034" amount="10000"/>
+        <ware ware="paintmod_0035" amount="10000"/>
+        <ware ware="paintmod_0036" amount="10000"/>
+        <ware ware="paintmod_0037" amount="10000"/>
+        <ware ware="paintmod_0038" amount="10000"/>
+        <ware ware="paintmod_0039" amount="10000"/>
+        <ware ware="paintmod_0040" amount="10000"/>
+        <ware ware="paintmod_0041" amount="10000"/>
+        <ware ware="paintmod_0042" amount="10000"/>
+        <ware ware="paintmod_0043" amount="10000"/>
+        <ware ware="paintmod_0044" amount="10000"/>
+        <ware ware="paintmod_0045" amount="10000"/>
+        <ware ware="paintmod_0046" amount="10000"/>
+        <ware ware="paintmod_0047" amount="10000"/>
+        <!--<ware ware="paintmod_0048" amount="10000"/> Default Paintmod: Foundation Red -->
+        <!--<ware ware="paintmod_0049" amount="10000"/> Default Paintmod: Foundation Green -->
+        <!--<ware ware="paintmod_0050" amount="10000"/> Default Paintmod: Foundation Yellow -->
+        <ware ware="paintmod_0051" amount="10000"/>
+        <ware ware="paintmod_0052" amount="10000"/>
+        <ware ware="paintmod_0053" amount="10000"/>
+        <ware ware="paintmod_0054" amount="10000"/>
+        <ware ware="paintmod_0055" amount="10000"/>
+        <ware ware="paintmod_0056" amount="10000"/>
+        <ware ware="paintmod_0057" amount="10000"/>
+        <ware ware="paintmod_0058" amount="10000"/>
+        <ware ware="paintmod_0059" amount="10000"/>
+        <ware ware="paintmod_0060" amount="10000"/>
+        <ware ware="paintmod_0061" amount="10000"/>
+        <ware ware="paintmod_0062" amount="10000"/>
+        <ware ware="paintmod_0063" amount="10000"/>
+        <ware ware="paintmod_0064" amount="10000"/>
+        <ware ware="paintmod_0065" amount="10000"/>
+        <ware ware="paintmod_0066" amount="10000"/>
+        <ware ware="paintmod_0067" amount="10000"/>
+        <ware ware="paintmod_0068" amount="10000"/>
+        <ware ware="paintmod_0069" amount="10000"/>
+        <ware ware="paintmod_0070" amount="10000"/>
+        <ware ware="paintmod_0071" amount="10000"/>
+        <ware ware="paintmod_0072" amount="10000"/>
+        <ware ware="paintmod_0073" amount="10000"/>
+        <ware ware="paintmod_0074" amount="10000"/>
+        <ware ware="paintmod_0075" amount="10000"/>
+        <ware ware="paintmod_0076" amount="10000"/>
+        <ware ware="paintmod_0077" amount="10000"/>
+        <ware ware="paintmod_0078" amount="10000"/>
+        <ware ware="paintmod_0079" amount="10000"/>
+        <ware ware="paintmod_0080" amount="10000"/>
+        <ware ware="paintmod_0081" amount="10000"/>
+        <ware ware="paintmod_0082" amount="10000"/>
+        <ware ware="paintmod_0083" amount="10000"/>
+        <ware ware="paintmod_0084" amount="10000"/>
+        <ware ware="paintmod_0085" amount="10000"/>
+        <ware ware="paintmod_0086" amount="10000"/>
+        <ware ware="paintmod_0087" amount="10000"/>
+        <ware ware="paintmod_0088" amount="10000"/>
+        <ware ware="paintmod_0089" amount="10000"/>
+        <ware ware="paintmod_0090" amount="10000"/>
+        <ware ware="paintmod_0091" amount="10000"/>
+        <ware ware="paintmod_0092" amount="10000"/>
+        <ware ware="paintmod_0093" amount="10000"/>
+        <ware ware="paintmod_0094" amount="10000"/>
+        <ware ware="paintmod_0095" amount="10000"/>
+        <ware ware="paintmod_0096" amount="10000"/>
+        <!--<ware ware="paintmod_0097" amount="10000"/> Default Paintmod: Cardinal -->
+        <!--<ware ware="paintmod_0098" amount="10000"/> Default Paintmod: Cobalt -->
+        <!--<ware ware="paintmod_0099" amount="10000"/> Default Paintmod: Sage -->
+        <!--<ware ware="paintmod_0100" amount="10000"/> Default Paintmod: Saffron -->
+        <ware ware="paintmod_0101" amount="10000"/>
+        <ware ware="paintmod_0102" amount="10000"/>
+        <ware ware="paintmod_0103" amount="10000"/>
+        <ware ware="paintmod_0104" amount="10000"/>
+        <ware ware="paintmod_0105" amount="10000"/>
+        <ware ware="paintmod_0106" amount="10000"/>
+        <ware ware="paintmod_0107" amount="10000"/>
+        <ware ware="paintmod_0108" amount="10000"/>
+        <ware ware="paintmod_0109" amount="10000"/>
+        <ware ware="paintmod_0110" amount="10000"/>
+        <ware ware="paintmod_0111" amount="10000"/>
+        <ware ware="paintmod_0112" amount="10000"/>
+        <ware ware="paintmod_0113" amount="10000"/>
+        <ware ware="paintmod_0114" amount="10000"/>
+        <ware ware="paintmod_0115" amount="10000"/>
+        <ware ware="paintmod_0116" amount="10000"/>
+        <ware ware="paintmod_0117" amount="10000"/>
+        <ware ware="paintmod_0118" amount="10000"/>
+        <ware ware="paintmod_0119" amount="10000"/>
+        <ware ware="paintmod_0120" amount="10000"/>
+        <ware ware="paintmod_0121" amount="10000"/>
+        <ware ware="paintmod_0122" amount="10000"/>
+        <ware ware="paintmod_0123" amount="10000"/>
+        <ware ware="paintmod_0124" amount="10000"/>
+        <ware ware="paintmod_0125" amount="10000"/>
+        <ware ware="paintmod_0126" amount="10000"/>
+        <ware ware="paintmod_0127" amount="10000"/>
+        <ware ware="paintmod_0128" amount="10000"/>
+        <ware ware="paintmod_0129" amount="10000"/>
+        <ware ware="paintmod_0130" amount="10000"/>
+        <ware ware="paintmod_0131" amount="10000"/>
+        <ware ware="paintmod_0132" amount="10000"/>
+        <ware ware="paintmod_0133" amount="10000"/>
+        <ware ware="paintmod_0134" amount="10000"/>
+        <ware ware="paintmod_0135" amount="10000"/>
+        <ware ware="paintmod_0136" amount="10000"/>
+        <ware ware="paintmod_0137" amount="10000"/>
+        <ware ware="paintmod_0138" amount="10000"/>
+        <ware ware="paintmod_0139" amount="10000"/>
+        <ware ware="paintmod_0140" amount="10000"/>
+        <ware ware="paintmod_0141" amount="10000"/>
+        <ware ware="paintmod_0142" amount="10000"/>
+        <ware ware="paintmod_0143" amount="10000"/>
+        <ware ware="paintmod_0144" amount="10000"/>
+        <ware ware="paintmod_0145" amount="10000"/>
+        <ware ware="paintmod_0146" amount="10000"/>
+        <ware ware="paintmod_0147" amount="10000"/>
+        <ware ware="paintmod_0148" amount="10000"/>
+        <ware ware="paintmod_0149" amount="10000"/>
+        <ware ware="paintmod_0150" amount="10000"/>
+        <ware ware="paintmod_0151" amount="10000"/>
+        <ware ware="paintmod_0152" amount="10000"/>
+        <ware ware="paintmod_0153" amount="10000"/>
+        <ware ware="paintmod_0154" amount="10000"/>
+        <ware ware="paintmod_0155" amount="10000"/>
+        <ware ware="paintmod_0156" amount="10000"/>
+        <ware ware="paintmod_0157" amount="10000"/>
+        <ware ware="paintmod_0158" amount="10000"/>
+        <ware ware="paintmod_0159" amount="10000"/>
+        <ware ware="paintmod_0160" amount="10000"/>
+        <ware ware="paintmod_0161" amount="10000"/>
+        <ware ware="paintmod_0162" amount="10000"/>
+        <ware ware="paintmod_0163" amount="10000"/>
+        <ware ware="paintmod_0164" amount="10000"/>
+        <ware ware="paintmod_0165" amount="10000"/>
+        <ware ware="paintmod_0166" amount="10000"/>
+        <ware ware="paintmod_0167" amount="10000"/>
+        <ware ware="paintmod_0168" amount="10000"/>
+        <ware ware="paintmod_0169" amount="10000"/>
+        <ware ware="paintmod_0170" amount="10000"/>
+        <ware ware="paintmod_0171" amount="10000"/>
+        <ware ware="paintmod_0172" amount="10000"/>
+        <ware ware="paintmod_0173" amount="10000"/>
+        <ware ware="paintmod_0174" amount="10000"/>
+        <ware ware="paintmod_0175" amount="10000"/>
+        <ware ware="paintmod_0176" amount="10000"/>
+        <ware ware="paintmod_0177" amount="10000"/>
+        <ware ware="paintmod_0178" amount="10000"/>
+        <ware ware="paintmod_0179" amount="10000"/>
+        <ware ware="paintmod_0180" amount="10000"/>
+        <ware ware="paintmod_0181" amount="10000"/>
+        <ware ware="paintmod_0182" amount="10000"/>
+        <ware ware="paintmod_0183" amount="10000"/>
+        <ware ware="paintmod_0184" amount="10000"/>
+        <ware ware="paintmod_0185" amount="10000"/>
+        <ware ware="paintmod_0186" amount="10000"/>
+        <ware ware="paintmod_0187" amount="10000"/>
+        <ware ware="paintmod_0188" amount="10000"/>
+        <ware ware="paintmod_0189" amount="10000"/>
+        <ware ware="paintmod_0190" amount="10000"/>
+        <ware ware="paintmod_0191" amount="10000"/>
+        <ware ware="paintmod_0192" amount="10000"/>
+        <ware ware="paintmod_0193" amount="10000"/>
+        <ware ware="paintmod_0194" amount="10000"/>
+        <ware ware="paintmod_0195" amount="10000"/>
+        <ware ware="paintmod_0196" amount="10000"/>
+        <ware ware="paintmod_0197" amount="10000"/>
+        <ware ware="paintmod_0198" amount="10000"/>
+        <ware ware="paintmod_0199" amount="10000"/>
+        <ware ware="paintmod_0200" amount="10000"/>
+        <ware ware="paintmod_0201" amount="10000"/>
+        <ware ware="paintmod_0202" amount="10000"/>
+        <ware ware="paintmod_0203" amount="10000"/>
+        <ware ware="paintmod_0204" amount="10000"/>
+        <ware ware="paintmod_0205" amount="10000"/>
+        <ware ware="paintmod_0206" amount="10000"/>
+        <ware ware="paintmod_0207" amount="10000"/>
+        <ware ware="paintmod_0208" amount="10000"/>
+        <ware ware="paintmod_0209" amount="10000"/>
+        <ware ware="paintmod_0210" amount="10000"/>
+        <ware ware="paintmod_0211" amount="10000"/>
+        <ware ware="paintmod_0212" amount="10000"/>
+        <ware ware="paintmod_0213" amount="10000"/>
+        <ware ware="paintmod_0214" amount="10000"/>
+        <ware ware="paintmod_0215" amount="10000"/>
+        <ware ware="paintmod_0216" amount="10000"/>
+        <ware ware="paintmod_0217" amount="10000"/>
+        <ware ware="paintmod_0218" amount="10000"/>
+        <ware ware="paintmod_0219" amount="10000"/>
+        <ware ware="paintmod_0220" amount="10000"/>
+        <ware ware="paintmod_0221" amount="10000"/>
+        <ware ware="paintmod_0222" amount="10000"/>
+        <ware ware="paintmod_0223" amount="10000"/>
+        <ware ware="paintmod_0224" amount="10000"/>
+        <ware ware="paintmod_0225" amount="10000"/>
+        <ware ware="paintmod_0226" amount="10000"/>
+        <ware ware="paintmod_0227" amount="10000"/>
+        <ware ware="paintmod_0228" amount="10000"/>
+        <ware ware="paintmod_0229" amount="10000"/>
+        <ware ware="paintmod_0230" amount="10000"/>
+        <ware ware="paintmod_0231" amount="10000"/>
+        <ware ware="paintmod_0232" amount="10000"/>
+        <ware ware="paintmod_0233" amount="10000"/>
+        <ware ware="paintmod_0234" amount="10000"/>
+        <ware ware="paintmod_0235" amount="10000"/>
+        <ware ware="paintmod_0236" amount="10000"/>
+        <ware ware="paintmod_0237" amount="10000"/>
+        <ware ware="paintmod_0238" amount="10000"/>
+        <ware ware="paintmod_0239" amount="10000"/>
+        <ware ware="paintmod_0240" amount="10000"/>
+        <ware ware="paintmod_0241" amount="10000"/>
+        <ware ware="paintmod_0242" amount="10000"/>
+        <ware ware="paintmod_0243" amount="10000"/>
+        <ware ware="paintmod_0244" amount="10000"/>
+        <ware ware="paintmod_0245" amount="10000"/>
+        <ware ware="paintmod_0246" amount="10000"/>
+        <ware ware="paintmod_0247" amount="10000"/>
+        <ware ware="paintmod_0248" amount="10000"/>
+        <ware ware="paintmod_0249" amount="10000"/>
+        <ware ware="paintmod_0250" amount="10000"/>
+        <ware ware="paintmod_0251" amount="10000"/>
+        <ware ware="paintmod_0252" amount="10000"/>
+        <ware ware="paintmod_0253" amount="10000"/>
+        <ware ware="paintmod_0254" amount="10000"/>
+        <ware ware="paintmod_0255" amount="10000"/>
+        <ware ware="paintmod_0256" amount="10000"/>
+        <ware ware="paintmod_0257" amount="10000"/>
+        <ware ware="paintmod_0258" amount="10000"/>
+        <ware ware="paintmod_0259" amount="10000"/>
+        <ware ware="paintmod_0260" amount="10000"/>
+        <ware ware="paintmod_0261" amount="10000"/>
+        <ware ware="paintmod_0262" amount="10000"/>
+        <ware ware="paintmod_0263" amount="10000"/>
+        <ware ware="paintmod_0264" amount="10000"/>
+        <ware ware="paintmod_0265" amount="10000"/>
+        <ware ware="paintmod_0266" amount="10000"/>
+        <ware ware="paintmod_0267" amount="10000"/>
+        <ware ware="paintmod_0268" amount="10000"/>
+        <ware ware="paintmod_0269" amount="10000"/>
+        <ware ware="paintmod_0270" amount="10000"/>
+        <ware ware="paintmod_0271" amount="10000"/>
+        <ware ware="paintmod_0272" amount="10000"/>
+        <ware ware="paintmod_0273" amount="10000"/>
+        <ware ware="paintmod_0274" amount="10000"/>
+        <ware ware="paintmod_0275" amount="10000"/>
+        <ware ware="paintmod_0276" amount="10000"/>
+        <ware ware="paintmod_0277" amount="10000"/>
+        <ware ware="paintmod_0278" amount="10000"/>
+        <ware ware="paintmod_0279" amount="10000"/>
+        <ware ware="paintmod_0280" amount="10000"/>
+        <ware ware="paintmod_0281" amount="10000"/>
+        <ware ware="paintmod_0282" amount="10000"/>
+        <ware ware="paintmod_0283" amount="10000"/>
+        <ware ware="paintmod_0284" amount="10000"/>
+        <ware ware="paintmod_0285" amount="10000"/>
+        <ware ware="paintmod_0286" amount="10000"/>
+        <ware ware="paintmod_0287" amount="10000"/>
+        <ware ware="paintmod_0288" amount="10000"/>
+        <ware ware="paintmod_0289" amount="10000"/>
+        <ware ware="paintmod_0290" amount="10000"/>
+        <ware ware="paintmod_0291" amount="10000"/>
+        <ware ware="paintmod_0292" amount="10000"/>
+        <ware ware="weapon_gen_spacesuit_repairlaser_01_mk1"/>
+        <ware ware="software_scannerobjectmk3"/>
+      </inventory>
+      <blueprints>
+        <ware ware="paintmod_0006"/>
+        <ware ware="paintmod_0048"/>
+        <ware ware="paintmod_0049"/>
+        <ware ware="paintmod_0050"/>
+        <ware ware="paintmod_0097"/>
+        <ware ware="paintmod_0098"/>
+        <ware ware="paintmod_0099"/>
+        <ware ware="paintmod_0100"/>
+      </blueprints>
+      <knownspace>
+        <space sector="cluster_14_sector001_macro"/>
+      </knownspace>
+      <theme paint="painttheme_player_01"/>
+      <ship>
+        <loadout>
+          <macros>
+            <engine macro="engine_arg_s_travel_01_mk2_macro" path="../con_engine_01"/>
+            <engine macro="engine_arg_s_travel_01_mk2_macro" path="../con_engine_02"/>
+            <weapon macro="weapon_gen_s_laser_01_mk1_macro" path="../con_primaryweapon_01" optional="1"/>
+            <weapon macro="weapon_gen_s_laser_01_mk1_macro" path="../con_primaryweapon_02" optional="1"/>
+            <shield macro="shield_arg_s_standard_01_mk1_macro" path="../con_shield_01" optional="1"/>
+          </macros>
+          <ammunition>
+            <ammunition macro="countermeasure_flares_01_macro" exact="4" optional="false"/>
+            <ammunition macro="eq_arg_satellite_01_macro" exact="10" optional="true"/>
+          </ammunition>
+          <software>
+            <software ware="software_trademk1"/>
+            <software ware="software_scannerlongrangemk2"/>
+          </software>
+          <virtualmacros>
+            <thruster macro="thruster_gen_s_allround_01_mk1_macro"/>
+          </virtualmacros>
+        </loadout>
+      </ship>
+    </player>
+  </gamestart>
+</gamestarts>

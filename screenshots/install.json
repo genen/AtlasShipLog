@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/install",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ship Log",
+      "hasCanvas": false,
+      "bodyTextLen": 1405,
+      "bodyTextHash": "0f88cdf4cca56a1f913eb49162cfe0423af67190958a5bca592d21dafedd3fc2",
+      "bodyTextPrefix": "SHIP LOG Manifest Source Install INSTALL From zip to log file Th",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/install.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ship Log",
+      "hasCanvas": false,
+      "bodyTextLen": 1405,
+      "bodyTextHash": "0f88cdf4cca56a1f913eb49162cfe0423af67190958a5bca592d21dafedd3fc2",
+      "bodyTextPrefix": "SHIP LOG Manifest Source Install INSTALL From zip to log file Th",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/install-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/install.json"
+}

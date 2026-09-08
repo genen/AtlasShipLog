@@ -1,0 +1,44 @@
+datetime,ship_id,ship_name,station_name,station_id,cargo_volume,action,docked
+on
+2026-09-07 21:38:32,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,leave,0
+2026-09-07 21:38:32,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,leave,0
+2026-09-07 21:38:32,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,leave,0
+2026-09-07 21:38:32,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,leave,0
+2026-09-07 21:38:32,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,leave,0
+2026-09-07 21:38:32,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,leave,0
+2026-09-07 21:38:32,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,leave,0
+2026-09-07 21:38:40,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,dock,1
+2026-09-07 21:38:40,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,dock,1
+2026-09-07 21:38:40,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,dock,1
+2026-09-07 21:38:40,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,dock,1
+2026-09-07 21:38:40,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,dock,1
+2026-09-07 21:38:40,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,dock,1
+2026-09-07 21:38:40,NJW-523,"Xperimental Shuttle","MIN Teladi Equipment Dock",VYD-034,0,dock,1
+2026-09-07 21:39:29,NMK-934,"Demeter Sentinel","ARG Silicon Refinery I",EWU-383,0,leave,0
+2026-09-07 21:39:29,NMK-934,"Demeter Sentinel","ARG Silicon Refinery I",EWU-383,0,leave,0
+2026-09-07 21:39:29,NMK-934,"Demeter Sentinel","ARG Silicon Refinery I",EWU-383,0,leave,0
+2026-09-07 21:39:29,NMK-934,"Demeter Sentinel","ARG Silicon Refinery I",EWU-383,0,leave,0
+2026-09-07 21:39:29,NMK-934,"Demeter Sentinel","ARG Silicon Refinery I",EWU-383,0,leave,0
+2026-09-07 21:39:29,NMK-934,"Demeter Sentinel","ARG Silicon Refinery I",EWU-383,0,leave,0
+2026-09-07 21:39:29,NMK-934,"Demeter Sentinel","ARG Silicon Refinery I",EWU-383,0,leave,0
+2026-09-07 21:39:37,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,180,dock,1
+2026-09-07 21:39:37,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,180,dock,1
+2026-09-07 21:39:37,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,180,dock,1
+2026-09-07 21:39:37,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,180,dock,1
+2026-09-07 21:39:37,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,180,dock,1
+2026-09-07 21:39:37,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,180,dock,1
+2026-09-07 21:39:37,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,180,dock,1
+2026-09-07 21:39:50,AFZ-581,"Grouper (Mineral)","BOR Ore Refinery I",VYT-684,2560,dock,1
+2026-09-07 21:39:50,AFZ-581,"Grouper (Mineral)","BOR Ore Refinery I",VYT-684,2560,dock,1
+2026-09-07 21:39:50,AFZ-581,"Grouper (Mineral)","BOR Ore Refinery I",VYT-684,2560,dock,1
+2026-09-07 21:39:50,AFZ-581,"Grouper (Mineral)","BOR Ore Refinery I",VYT-684,2560,dock,1
+2026-09-07 21:39:50,AFZ-581,"Grouper (Mineral)","BOR Ore Refinery I",VYT-684,2560,dock,1
+2026-09-07 21:39:50,AFZ-581,"Grouper (Mineral)","BOR Ore Refinery I",VYT-684,2560,dock,1
+2026-09-07 21:39:50,AFZ-581,"Grouper (Mineral)","BOR Ore Refinery I",VYT-684,2560,dock,1
+2026-09-07 21:40:01,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,0,leave,0
+2026-09-07 21:40:01,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,0,leave,0
+2026-09-07 21:40:01,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,0,leave,0
+2026-09-07 21:40:01,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,0,leave,0
+2026-09-07 21:40:01,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,0,leave,0
+2026-09-07 21:40:01,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,0,leave,0
+2026-09-07 21:40:01,TJS-941,"Hermes Sentinel","ARG Advanced Electronics Factory I",JTT-783,0,leave,0

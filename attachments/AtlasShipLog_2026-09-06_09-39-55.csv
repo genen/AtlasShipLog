@@ -1,0 +1,456 @@
+datetime,ship_id,ship_name,station_name,station_id,cargo_volume,action,docked
+2026-09-06 09:40:16,WSJ-059,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,0,leave,0
+2026-09-06 09:40:20,XLF-270,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:40:22,NBF-958,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,44580,dock,1
+2026-09-06 09:40:23,HZJ-030,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:40:23,AXJ-724,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:40:24,GCE-642,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,11520,dock,1
+2026-09-06 09:40:25,KIQ-810,"Plutus (Mineral) Sentinel","Pontifex's Claim Advanced Electronics Factory",REF-945,0,leave,0
+2026-09-06 09:40:25,WZP-426,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:40:27,OVJ-901,"Donia","Holy Vision High Tech Factory III",VNT-966,28670,leave,0
+2026-09-06 09:40:28,QNW-526,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,11700,leave,0
+2026-09-06 09:40:29,QUB-690,"Helios E S","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,0,dock,1
+2026-09-06 09:40:32,QHU-139,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:40:37,HZJ-030,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:40:37,MUK-306,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,58500,dock,1
+2026-09-06 09:40:37,JTD-897,"Helios E S","The Reach Solar Power Plant II",QQD-318,480,leave,0
+2026-09-06 09:40:39,AXJ-724,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:40:39,AAK-148,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:40:43,ETN-356,"Helios E S","ARG Smart Chip Factory I",FNS-663,50,dock,1
+2026-09-06 09:40:43,OFW-036,"Demeter Sentinel B","Pontifex's Claim Hull Parts Factory I",ADZ-310,0,dock,1
+2026-09-06 09:40:46,NBF-061,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,60300,leave,0
+2026-09-06 09:40:46,JWY-286,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,58500,dock,1
+2026-09-06 09:40:47,JQA-191,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:40:48,XLT-054,"Plutus (Gas) Sentinel","TEL Graphene Refinery II",EZD-888,3840,dock,1
+2026-09-06 09:40:48,GCE-642,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,0,leave,0
+2026-09-06 09:40:49,WZP-426,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:40:49,HZJ-030,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:40:49,QQB-578,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:40:49,NBF-958,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,39780,leave,0
+2026-09-06 09:40:54,PTJ-277,"Buffalo","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,0,dock,1
+2026-09-06 09:40:56,QUB-690,"Helios E S","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,8280,leave,0
+2026-09-06 09:40:56,DRQ-956,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,11520,dock,1
+2026-09-06 09:40:56,QHU-139,"Helios E S","The Reach Solar Power Plant II",QQD-318,60,leave,0
+2026-09-06 09:41:00,VNK-868,"Donia","Holy Vision High Tech Factory III",VNT-966,25200,dock,1
+2026-09-06 09:41:04,AAK-148,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,1920,leave,0
+2026-09-06 09:41:05,JQA-191,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:41:05,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,28840,dock,1
+2026-09-06 09:41:08,WBS-024,"Sturgeon","Pontifex's Claim Engine Part Factory III",AQV-353,0,dock,1
+2026-09-06 09:41:09,OFW-036,"Demeter Sentinel B","Pontifex's Claim Hull Parts Factory I",ADZ-310,9480,leave,0
+2026-09-06 09:41:11,XLT-054,"Plutus (Gas) Sentinel","TEL Graphene Refinery II",EZD-888,0,leave,0
+2026-09-06 09:41:11,MUK-306,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,54660,leave,0
+2026-09-06 09:41:13,LPE-060,"Plutus (Mineral) Sentinel","Pontifex's Claim Hull Parts Factory I",ADZ-310,11520,dock,1
+2026-09-06 09:41:13,QQB-578,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:41:15,IEF-290,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,4700,leave,0
+2026-09-06 09:41:15,ETN-356,"Helios E S","ARG Smart Chip Factory I",FNS-663,0,leave,0
+2026-09-06 09:41:15,DMN-313,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,50780,dock,1
+2026-09-06 09:41:19,TLQ-008,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:41:20,DRQ-956,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,0,leave,0
+2026-09-06 09:41:21,ZQL-206,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:41:21,ANL-910,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:41:22,JQA-191,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:41:25,PTJ-277,"Buffalo","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,576,leave,0
+2026-09-06 09:41:26,MBD-120,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,52848,leave,0
+2026-09-06 09:41:27,IQB-692,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:41:32,VNK-868,"Donia","Holy Vision High Tech Factory III",VNT-966,22200,leave,0
+2026-09-06 09:41:33,USH-347,"Demeter Sentinel B","Pontifex's Claim Scrap Processing Factory I",DGT-819,9480,dock,1
+2026-09-06 09:41:35,QTV-475,"Demeter Sentinel B","PAR Engine Part Factory I",ZYC-088,0,dock,1
+2026-09-06 09:41:36,KEZ-716,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,dock,1
+2026-09-06 09:41:36,TLQ-008,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:41:37,LPE-060,"Plutus (Mineral) Sentinel","Pontifex's Claim Hull Parts Factory I",ADZ-310,0,leave,0
+2026-09-06 09:41:38,WBS-024,"Sturgeon","Pontifex's Claim Engine Part Factory III",AQV-353,30000,leave,0
+2026-09-06 09:41:38,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,28340,leave,0
+2026-09-06 09:41:42,JQN-431,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:41:45,ANL-910,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,5760,leave,0
+2026-09-06 09:41:46,ASH-012,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,58500,dock,1
+2026-09-06 09:41:47,PCG-127,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:41:48,DMN-313,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,39260,leave,0
+2026-09-06 09:41:49,RQE-628,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:41:49,ZQL-206,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:41:49,EJJ-360,"Helios E S","ARG Food Ration Factory I",GJV-128,400,dock,1
+2026-09-06 09:41:50,LCW-332,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:41:51,IQB-692,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:41:51,TBX-810,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:41:52,TLQ-008,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:41:53,QFT-355,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,51370,leave,0
+2026-09-06 09:41:53,IGH-423,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,11520,dock,1
+2026-09-06 09:41:53,YQC-359,"Crane E (Gas)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,58500,dock,1
+2026-09-06 09:41:55,TBN-098,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:41:56,TNE-965,"Boa S","Pontifex's Claim High Tech Factory V",NAD-148,0,dock,1
+2026-09-06 09:41:57,SBU-411,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,42258,dock,1
+2026-09-06 09:41:58,RQE-628,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:41:59,USH-347,"Demeter Sentinel B","Pontifex's Claim Scrap Processing Factory I",DGT-819,0,leave,0
+2026-09-06 09:41:59,QTV-475,"Demeter Sentinel B","PAR Engine Part Factory I",ZYC-088,5835,leave,0
+2026-09-06 09:41:59,KEZ-716,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,11520,leave,0
+2026-09-06 09:42:04,IQZ-740,"Demeter Sentinel B","Pontifex's Claim Hull Parts Factory I",ADZ-310,0,dock,1
+2026-09-06 09:42:06,ZQL-206,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:42:07,JQN-431,"Helios E S","The Reach Solar Power Plant II",QQD-318,400,leave,0
+2026-09-06 09:42:08,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,28340,dock,1
+2026-09-06 09:42:09,UDG-742,"Helios E S","TEL Medical Supply Factory II",MBK-129,400,dock,1
+2026-09-06 09:42:10,PCG-127,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,5376,leave,0
+2026-09-06 09:42:13,LCW-332,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:42:14,RQE-628,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:42:17,TBX-810,"Helios E S","The Reach Solar Power Plant II",QQD-318,25500,leave,0
+2026-09-06 09:42:17,IGH-423,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,0,leave,0
+2026-09-06 09:42:18,QUR-506,"Plutus (Mineral) Vanguard S","Hatikvah's Choice I High Tech Factory III",LTV-839,9000,dock,1
+2026-09-06 09:42:19,TBN-098,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:42:19,IEF-290,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,4700,dock,1
+2026-09-06 09:42:19,ASH-012,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,0,leave,0
+2026-09-06 09:42:21,TNE-965,"Boa S","Pontifex's Claim High Tech Factory V",NAD-148,1408,leave,0
+2026-09-06 09:42:22,EJJ-360,"Helios E S","ARG Food Ration Factory I",GJV-128,0,leave,0
+2026-09-06 09:42:27,YQC-359,"Crane E (Gas)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,46980,leave,0
+2026-09-06 09:42:28,IBR-615,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,dock,1
+2026-09-06 09:42:29,IQZ-740,"Demeter Sentinel B","Pontifex's Claim Hull Parts Factory I",ADZ-310,9480,leave,0
+2026-09-06 09:42:32,SBU-411,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,40338,leave,0
+2026-09-06 09:42:33,UDG-742,"Helios E S","TEL Medical Supply Factory II",MBK-129,0,leave,0
+2026-09-06 09:42:36,FJS-999,"Helios E S","Pontifex's Claim Advanced Electronics Factory",REF-945,0,dock,1
+2026-09-06 09:42:38,FIK-323,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:42:38,UFP-606,"Heron E S","ANT Hull Part Factory I",EKR-765,1600,dock,1
+2026-09-06 09:42:39,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,23040,leave,0
+2026-09-06 09:42:42,QUR-506,"Plutus (Mineral) Vanguard S","Hatikvah's Choice I High Tech Factory III",LTV-839,0,leave,0
+2026-09-06 09:42:44,PBN-587,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:42:45,CDM-039,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,58500,dock,1
+2026-09-06 09:42:46,WZP-426,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,11520,dock,1
+2026-09-06 09:42:46,PKA-282,"Plutus (Mineral) Sentinel","HOP Silicon Refinery I",UQG-446,2400,dock,1
+2026-09-06 09:42:52,IBR-615,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,2000,leave,0
+2026-09-06 09:42:53,HRD-564,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:42:56,HMT-822,"Crane E (Gas)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,46980,leave,0
+2026-09-06 09:42:56,MUK-306,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,54660,dock,1
+2026-09-06 09:42:59,WIS-682,"Helios E S","TEL Teladianium Foundry I",PJT-233,945,dock,1
+2026-09-06 09:43:03,FIK-323,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:43:03,DEN-753,"Dolphin A","ANT Engine Part Factory I",OCU-662,0,dock,1
+2026-09-06 09:43:05,AUN-275,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,3400,leave,0
+2026-09-06 09:43:06,MCT-993,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:43:08,PBN-587,"Helios E S","The Reach Solar Power Plant II",QQD-318,360,leave,0
+2026-09-06 09:43:08,MBG-887,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,62300,dock,1
+2026-09-06 09:43:10,PKA-282,"Plutus (Mineral) Sentinel","HOP Silicon Refinery I",UQG-446,0,leave,0
+2026-09-06 09:43:10,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,23040,dock,1
+2026-09-06 09:43:11,WZP-426,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,0,leave,0
+2026-09-06 09:43:11,UFP-606,"Heron E S","ANT Hull Part Factory I",EKR-765,0,leave,0
+2026-09-06 09:43:12,TQE-854,"Dolphin A","ARG Engine Part Factory I",LZL-583,0,dock,1
+2026-09-06 09:43:12,NWO-018,"Vulture Sentinel Loop","Pontifex's Claim High Tech Factory V",NAD-148,15088,dock,1
+2026-09-06 09:43:17,HRD-564,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:43:18,ULX-033,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:43:19,FMT-081,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,58500,dock,1
+2026-09-06 09:43:19,QQB-578,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:43:20,OXF-316,"Helios E S","Bright Promise Solar Power Plant II",TOI-028,0,dock,1
+2026-09-06 09:43:23,WIS-682,"Helios E S","TEL Teladianium Foundry I",PJT-233,0,leave,0
+2026-09-06 09:43:25,SBU-411,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,40338,dock,1
+2026-09-06 09:43:26,FJS-999,"Helios E S","Pontifex's Claim Advanced Electronics Factory",REF-945,1200,leave,0
+2026-09-06 09:43:27,PYS-860,"Helios E S","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,25500,dock,1
+2026-09-06 09:43:28,DEN-753,"Dolphin A","ANT Engine Part Factory I",OCU-662,9150,leave,0
+2026-09-06 09:43:29,RRX-607,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:43:29,MBD-120,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,52848,dock,1
+2026-09-06 09:43:31,MCT-993,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,3360,leave,0
+2026-09-06 09:43:36,NWO-018,"Vulture Sentinel Loop","Pontifex's Claim High Tech Factory V",NAD-148,0,leave,0
+2026-09-06 09:43:36,ZJZ-990,"Sturgeon","Mega Warf",XAL-423,30000,dock,1
+2026-09-06 09:43:36,TQE-854,"Dolphin A","ARG Engine Part Factory I",LZL-583,9150,leave,0
+2026-09-06 09:43:37,STI-974,"Plutus (Gas) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,dock,1
+2026-09-06 09:43:38,EHV-877,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:43:40,AOS-491,"Crane E (Gas)","Antigone Memorial High Tech Factory I",PTZ-605,58500,dock,1
+2026-09-06 09:43:41,OJH-253,"Demeter Sentinel B","Mega Warf",XAL-423,9150,dock,1
+2026-09-06 09:43:42,EMU-408,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:43:42,ULX-033,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:43:43,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,22540,leave,0
+2026-09-06 09:43:44,QQB-578,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:43:45,OXF-316,"Helios E S","Bright Promise Solar Power Plant II",TOI-028,600,leave,0
+2026-09-06 09:43:52,FMT-081,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,48672,leave,0
+2026-09-06 09:43:52,PYS-860,"Helios E S","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,0,leave,0
+2026-09-06 09:43:53,RRX-607,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:43:54,QLJ-404,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,43140,dock,1
+2026-09-06 09:44:00,SBU-411,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,17298,leave,0
+2026-09-06 09:44:00,IQB-692,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:44:01,STI-974,"Plutus (Gas) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,11520,leave,0
+2026-09-06 09:44:02,EHV-877,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:44:04,ZJZ-990,"Sturgeon","Mega Warf",XAL-423,0,leave,0
+2026-09-06 09:44:05,JZI-967,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:44:05,OJH-253,"Demeter Sentinel B","Mega Warf",XAL-423,0,leave,0
+2026-09-06 09:44:06,JTD-897,"Helios E S","ARG Hull Part Factory I",WQS-031,480,dock,1
+2026-09-06 09:44:06,EMU-408,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,2880,leave,0
+2026-09-06 09:44:13,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,22540,dock,1
+2026-09-06 09:44:15,SHE-657,"Helios E","Solar 44",SOO-767,0,dock,1
+2026-09-06 09:44:15,MBG-887,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,48780,leave,0
+2026-09-06 09:44:20,NBF-958,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,39780,dock,1
+2026-09-06 09:44:21,QLJ-404,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,39300,leave,0
+2026-09-06 09:44:21,UBQ-937,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:44:22,PZT-341,"Donia","Holy Vision High Tech Factory III",VNT-966,45000,dock,1
+2026-09-06 09:44:23,UOJ-402,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,36670,dock,1
+2026-09-06 09:44:24,SJT-651,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:44:25,IQB-692,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:44:28,PFF-435,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,dock,1
+2026-09-06 09:44:30,JZI-967,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,2440,leave,0
+2026-09-06 09:44:32,AOS-491,"Crane E (Gas)","Antigone Memorial High Tech Factory I",PTZ-605,0,leave,0
+2026-09-06 09:44:33,JTD-897,"Helios E S","ARG Hull Part Factory I",WQS-031,0,leave,0
+2026-09-06 09:44:33,QHU-139,"Helios E S","ARG Advanced Electronics Factory II",TDD-752,60,dock,1
+2026-09-06 09:44:33,AEC-277,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:44:39,SHE-657,"Helios E","Solar 44",SOO-767,3000,leave,0
+2026-09-06 09:44:42,BKE-770,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:44:42,JBG-083,"Helios E S","Bright Promise Solar Power Plant II",TOI-028,0,dock,1
+2026-09-06 09:44:42,IWH-517,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:44:43,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,17240,leave,0
+2026-09-06 09:44:43,OFW-036,"Demeter Sentinel B","HOP Paranid Shipyard",KRG-637,9480,dock,1
+2026-09-06 09:44:46,UBQ-937,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:44:47,TNE-965,"Boa S","HOP Field Coil Factory I",PHJ-751,1408,dock,1
+2026-09-06 09:44:47,NBF-958,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,37380,leave,0
+2026-09-06 09:44:48,WUK-078,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,45000,dock,1
+2026-09-06 09:44:48,SJT-651,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:44:48,KCC-965,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,62300,dock,1
+2026-09-06 09:44:51,PCG-127,"Plutus (Gas) Sentinel","PAR Helium Refinery I",RLL-773,5376,dock,1
+2026-09-06 09:44:53,PFF-435,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,11520,leave,0
+2026-09-06 09:44:54,ANL-910,"Plutus (Gas) Sentinel","ARG Refined Goods Complex II",NLK-523,5760,dock,1
+2026-09-06 09:44:56,HTF-029,"Demeter Sentinel B","HOP Engine Part Factory I",XFJ-298,0,dock,1
+2026-09-06 09:44:58,WSJ-059,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,45000,dock,1
+2026-09-06 09:44:59,AEC-277,"Helios E S","The Reach Solar Power Plant II",QQD-318,50,leave,0
+2026-09-06 09:45:04,ZBE-209,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,50780,dock,1
+2026-09-06 09:45:04,KEZ-716,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,11520,dock,1
+2026-09-06 09:45:06,QHU-139,"Helios E S","ARG Advanced Electronics Factory II",TDD-752,0,leave,0
+2026-09-06 09:45:06,JBG-083,"Helios E S","Bright Promise Solar Power Plant II",TOI-028,400,leave,0
+2026-09-06 09:45:06,TQE-854,"Dolphin A","Hatikvah's Choice I Shipyard I",DFL-505,9150,dock,1
+2026-09-06 09:45:07,FIK-323,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:45:07,OFW-036,"Demeter Sentinel B","HOP Paranid Shipyard",KRG-637,0,leave,0
+2026-09-06 09:45:07,BKE-770,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:45:08,IWH-517,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:45:12,TNE-965,"Boa S","HOP Field Coil Factory I",PHJ-751,0,leave,0
+2026-09-06 09:45:13,SYW-764,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:45:16,PCG-127,"Plutus (Gas) Sentinel","PAR Helium Refinery I",RLL-773,0,leave,0
+2026-09-06 09:45:16,JQN-431,"Helios E S","ARG Food Ration Factory I",GJV-128,400,dock,1
+2026-09-06 09:45:18,ANL-910,"Plutus (Gas) Sentinel","ARG Refined Goods Complex II",NLK-523,0,leave,0
+2026-09-06 09:45:19,KCC-965,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,48380,leave,0
+2026-09-06 09:45:20,WUK-078,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,0,leave,0
+2026-09-06 09:45:20,HTF-029,"Demeter Sentinel B","HOP Engine Part Factory I",XFJ-298,9150,leave,0
+2026-09-06 09:45:21,NKG-948,"Helios E S","ARG Hull Part Factory II",YWD-865,1694,dock,1
+2026-09-06 09:45:23,AAK-148,"Plutus (Gas) Sentinel","TEL Graphene Refinery II",EZD-888,1920,dock,1
+2026-09-06 09:45:26,PZT-341,"Donia","Holy Vision High Tech Factory III",VNT-966,37200,leave,0
+2026-09-06 09:45:26,BKT-566,"Barbarossa","Antigone Memorial High Tech Factory I",PTZ-605,0,dock,1
+2026-09-06 09:45:28,KEZ-716,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,0,leave,0
+2026-09-06 09:45:29,WSJ-059,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,34650,leave,0
+2026-09-06 09:45:30,IEF-290,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,leave,0
+2026-09-06 09:45:31,TQE-854,"Dolphin A","Hatikvah's Choice I Shipyard I",DFL-505,0,leave,0
+2026-09-06 09:45:32,FIK-323,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:45:32,HRD-564,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:45:38,DWD-091,"Crane E (Gas)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,46980,dock,1
+2026-09-06 09:45:38,SYW-764,"Helios E S","The Reach Solar Power Plant II",QQD-318,60,leave,0
+2026-09-06 09:45:40,MUK-306,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,48900,leave,0
+2026-09-06 09:45:42,IBR-615,"Plutus (Mineral) Sentinel","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,2000,dock,1
+2026-09-06 09:45:44,XLF-270,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:45:45,MCT-993,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,3360,dock,1
+2026-09-06 09:45:45,HRD-564,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:45:46,NKG-948,"Helios E S","ARG Hull Part Factory II",YWD-865,0,leave,0
+2026-09-06 09:45:48,AAK-148,"Plutus (Gas) Sentinel","TEL Graphene Refinery II",EZD-888,0,leave,0
+2026-09-06 09:45:49,JQN-431,"Helios E S","ARG Food Ration Factory I",GJV-128,0,leave,0
+2026-09-06 09:45:50,LCW-332,"Plutus (Gas) Sentinel","ANT Refined Goods Complex II",YWO-168,11520,dock,1
+2026-09-06 09:45:54,NBF-958,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,37380,dock,1
+2026-09-06 09:45:54,BKT-566,"Barbarossa","Antigone Memorial High Tech Factory I",PTZ-605,21000,leave,0
+2026-09-06 09:45:56,FMT-081,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,48672,dock,1
+2026-09-06 09:45:57,QFT-355,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,51370,dock,1
+2026-09-06 09:46:00,IQZ-740,"Demeter Sentinel B","HOP Paranid Shipyard",KRG-637,9480,dock,1
+2026-09-06 09:46:01,WSJ-059,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,34650,dock,1
+2026-09-06 09:46:01,HRD-564,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:46:01,MCT-993,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:46:02,SUO-617,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:46:02,FBB-871,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,62300,dock,1
+2026-09-06 09:46:03,RRX-607,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:46:06,IBR-615,"Plutus (Mineral) Sentinel","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,0,leave,0
+2026-09-06 09:46:08,XLF-270,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:46:14,QWC-294,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,50820,dock,1
+2026-09-06 09:46:15,LCW-332,"Plutus (Gas) Sentinel","ANT Refined Goods Complex II",YWO-168,0,leave,0
+2026-09-06 09:46:18,MCT-993,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:46:18,RRX-607,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:46:19,JWY-286,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,0,leave,0
+2026-09-06 09:46:20,NBF-958,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,34980,leave,0
+2026-09-06 09:46:20,TBX-810,"Helios E S","ARG Argon Shipyard",TIW-924,25500,dock,1
+2026-09-06 09:46:22,IMU-771,"Sturgeon","Mega Warf",XAL-423,30000,dock,1
+2026-09-06 09:46:24,CNU-146,"Helios E S","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,25500,dock,1
+2026-09-06 09:46:24,RLX-922,"Plutus (Gas) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,dock,1
+2026-09-06 09:46:24,IQZ-740,"Demeter Sentinel B","HOP Paranid Shipyard",KRG-637,0,leave,0
+2026-09-06 09:46:26,SUO-617,"Helios E S","The Reach Solar Power Plant II",QQD-318,240,leave,0
+2026-09-06 09:46:28,ETN-356,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:46:28,ZTJ-926,"Helios E","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,0,dock,1
+2026-09-06 09:46:30,QFT-355,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,48930,leave,0
+2026-09-06 09:46:30,FMT-081,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,11232,leave,0
+2026-09-06 09:46:30,YDG-188,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,dock,1
+2026-09-06 09:46:30,STI-974,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,11520,dock,1
+2026-09-06 09:46:32,EMU-408,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,2880,dock,1
+2026-09-06 09:46:33,WSJ-059,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,29850,leave,0
+2026-09-06 09:46:34,RRX-607,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:46:35,PBN-587,"Helios E S","ARG Advanced Electronics Factory I",PXG-402,360,dock,1
+2026-09-06 09:46:35,USH-347,"Demeter Sentinel B","PAR Refined Goods Complex I",JHC-671,0,dock,1
+2026-09-06 09:46:35,FBB-871,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,47420,leave,0
+2026-09-06 09:46:37,WZP-426,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:46:38,EHV-877,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:46:41,EMU-408,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:46:42,QWC-294,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,46980,leave,0
+2026-09-06 09:46:42,UDG-742,"Helios E S","Bright Promise Solar Power Plant II",TOI-028,0,dock,1
+2026-09-06 09:46:43,VNK-868,"Donia","Holy Vision High Tech Factory III",VNT-966,45000,dock,1
+2026-09-06 09:46:46,TBX-810,"Helios E S","ARG Argon Shipyard",TIW-924,0,leave,0
+2026-09-06 09:46:47,RLX-922,"Plutus (Gas) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,11520,leave,0
+2026-09-06 09:46:47,JZI-967,"Plutus (Mineral) Sentinel","ANT Silicon Refinery I",EXQ-751,2440,dock,1
+2026-09-06 09:46:48,EHV-877,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:46:50,ULX-033,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,11520,dock,1
+2026-09-06 09:46:50,CNU-146,"Helios E S","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,0,leave,0
+2026-09-06 09:46:52,MME-708,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,dock,1
+2026-09-06 09:46:52,ETN-356,"Helios E S","The Reach Solar Power Plant II",QQD-318,150,leave,0
+2026-09-06 09:46:53,ZTJ-926,"Helios E","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,6420,leave,0
+2026-09-06 09:46:54,YDG-188,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,11520,leave,0
+2026-09-06 09:46:54,IMU-771,"Sturgeon","Mega Warf",XAL-423,0,leave,0
+2026-09-06 09:46:55,STI-974,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,0,leave,0
+2026-09-06 09:46:56,ZQL-206,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:46:57,EMU-408,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:46:58,UBQ-937,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:47:00,USH-347,"Demeter Sentinel B","PAR Refined Goods Complex I",JHC-671,9480,leave,0
+2026-09-06 09:47:01,SHE-657,"Helios E","HOP Medical Supply Factory I",DLO-517,3000,dock,1
+2026-09-06 09:47:01,WZP-426,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:47:02,SHA-082,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:47:05,EHV-877,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:47:07,UBQ-937,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 09:47:08,UDG-742,"Helios E S","Bright Promise Solar Power Plant II",TOI-028,400,leave,0
+2026-09-06 09:47:09,QZE-533,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:47:10,BXX-226,"Donia","Holy Vision High Tech Factory III",VNT-966,36000,dock,1
+2026-09-06 09:47:12,JZI-967,"Plutus (Mineral) Sentinel","ANT Silicon Refinery I",EXQ-751,0,leave,0
+2026-09-06 09:47:14,ULX-033,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,0,leave,0
+2026-09-06 09:47:16,MME-708,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,2000,leave,0
+2026-09-06 09:47:19,WBS-024,"Sturgeon","Mega Warf",XAL-423,30000,dock,1
+2026-09-06 09:47:21,ZQL-206,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,2000,leave,0
+2026-09-06 09:47:22,PBN-587,"Helios E S","ARG Advanced Electronics Factory I",PXG-402,0,leave,0
+2026-09-06 09:47:23,UBQ-937,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:47:24,QTV-475,"Demeter Sentinel B","Mega Warf",XAL-423,5835,dock,1
+2026-09-06 09:47:25,AXJ-724,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:47:26,BKE-770,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:47:27,IWH-517,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:47:27,SHA-082,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:47:27,MBG-887,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,48780,dock,1
+2026-09-06 09:47:27,NBF-958,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,34980,dock,1
+2026-09-06 09:47:28,WIS-682,"Helios E S","Bright Promise Solar Power Plant II",TOI-028,0,dock,1
+2026-09-06 09:47:28,CKQ-609,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,58500,dock,1
+2026-09-06 09:47:30,TEG-373,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:47:33,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,17240,dock,1
+2026-09-06 09:47:33,QZE-533,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:47:36,UOJ-402,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,34670,leave,0
+2026-09-06 09:47:36,HZJ-030,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:47:39,DEN-753,"Dolphin A","Mega Warf",XAL-423,9150,dock,1
+2026-09-06 09:47:41,FBB-871,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,47420,dock,1
+2026-09-06 09:47:42,BXX-226,"Donia","Holy Vision High Tech Factory III",VNT-966,33600,leave,0
+2026-09-06 09:47:43,OXF-316,"Helios E S","TEL Medical Supply Factory I",FPQ-536,600,dock,1
+2026-09-06 09:47:45,VCY-333,"Sturgeon","ANT Quantum Tube Factory I",STG-661,1920,dock,1
+2026-09-06 09:47:47,VNK-868,"Donia","Holy Vision High Tech Factory III",VNT-966,39300,leave,0
+2026-09-06 09:47:47,TQE-854,"Dolphin A","Hatikvah's Choice I High Tech Factory IV",IVC-998,0,dock,1
+2026-09-06 09:47:48,QTV-475,"Demeter Sentinel B","Mega Warf",XAL-423,0,leave,0
+2026-09-06 09:47:49,SHE-657,"Helios E","HOP Medical Supply Factory I",DLO-517,0,leave,0
+2026-09-06 09:47:49,AXJ-724,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:47:49,IGH-423,"Plutus (Gas) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,0,dock,1
+2026-09-06 09:47:49,WBS-024,"Sturgeon","Mega Warf",XAL-423,0,leave,0
+2026-09-06 09:47:49,BKE-770,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:47:52,IWH-517,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:47:52,WIS-682,"Helios E S","Bright Promise Solar Power Plant II",TOI-028,450,leave,0
+2026-09-06 09:47:53,SJT-651,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,11520,dock,1
+2026-09-06 09:47:53,PFF-435,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,11520,dock,1
+2026-09-06 09:47:54,NBF-958,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,32580,leave,0
+2026-09-06 09:47:55,AEC-277,"Helios E S","ARG Smart Chip Factory I",FNS-663,50,dock,1
+2026-09-06 09:47:55,TEG-373,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:48:01,HZJ-030,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,480,leave,0
+2026-09-06 09:48:04,DEN-753,"Dolphin A","Mega Warf",XAL-423,0,leave,0
+2026-09-06 09:48:05,SSZ-431,"Demeter Sentinel B","TEL Teladi Trading Station",WVN-645,0,dock,1
+2026-09-06 09:48:05,JBG-083,"Helios E S","TEL Medical Supply Factory II",MBK-129,400,dock,1
+2026-09-06 09:48:06,YXF-196,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,0,leave,0
+2026-09-06 09:48:07,HFR-310,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:48:09,OXF-316,"Helios E S","TEL Medical Supply Factory I",FPQ-536,0,leave,0
+2026-09-06 09:48:09,VCY-333,"Sturgeon","ANT Quantum Tube Factory I",STG-661,0,leave,0
+2026-09-06 09:48:09,KNP-797,"Helios E","Pontifex's Claim Engine Part Factory III",AQV-353,0,dock,1
+2026-09-06 09:48:09,JMX-389,"Donia","Holy Vision High Tech Factory III",VNT-966,42000,dock,1
+2026-09-06 09:48:11,TQE-854,"Dolphin A","Hatikvah's Choice I High Tech Factory IV",IVC-998,9195,leave,0
+2026-09-06 09:48:12,WSJ-059,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,29850,dock,1
+2026-09-06 09:48:13,TBN-098,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:48:14,MBD-120,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,47472,leave,0
+2026-09-06 09:48:14,IGH-423,"Plutus (Gas) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,11520,leave,0
+2026-09-06 09:48:15,FBB-871,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,35900,leave,0
+2026-09-06 09:48:16,XLF-270,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:48:17,PFF-435,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,0,leave,0
+2026-09-06 09:48:18,SJT-651,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,0,leave,0
+2026-09-06 09:48:18,MUK-306,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,48900,dock,1
+2026-09-06 09:48:25,BRN-551,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:48:27,AEC-277,"Helios E S","ARG Smart Chip Factory I",FNS-663,0,leave,0
+2026-09-06 09:48:30,SSZ-431,"Demeter Sentinel B","TEL Teladi Trading Station",WVN-645,8850,leave,0
+2026-09-06 09:48:31,HFR-310,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,4640,leave,0
+2026-09-06 09:48:32,JBG-083,"Helios E S","TEL Medical Supply Factory II",MBK-129,0,leave,0
+2026-09-06 09:48:33,KCC-965,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,48380,dock,1
+2026-09-06 09:48:38,TBN-098,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:48:39,IQB-692,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:48:40,UOJ-402,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,34670,dock,1
+2026-09-06 09:48:40,XLF-270,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:48:42,JMX-389,"Donia","Holy Vision High Tech Factory III",VNT-966,39000,leave,0
+2026-09-06 09:48:45,WSJ-059,"Donia","Antigone Memorial High Tech Factory I",PTZ-605,0,leave,0
+2026-09-06 09:48:48,DWD-091,"Crane E (Gas)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,35460,leave,0
+2026-09-06 09:48:49,BRN-551,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:48:51,NWO-018,"Vulture Sentinel Loop","Solar 44",SOO-767,0,dock,1
+2026-09-06 09:48:52,MUK-306,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,37380,leave,0
+2026-09-06 09:48:56,QQB-578,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:48:57,XLT-054,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:48:58,KNP-797,"Helios E","Pontifex's Claim Engine Part Factory III",AQV-353,2880,leave,0
+2026-09-06 09:49:02,ZQL-206,"Plutus (Mineral) Sentinel","Holy Vision Scrap Processing Factory I",XMZ-138,2000,dock,1
+2026-09-06 09:49:03,YQC-359,"Crane E (Gas)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,46980,dock,1
+2026-09-06 09:49:04,IQB-692,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:49:09,ZBE-209,"Crane E (Mineral)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,43960,leave,0
+2026-09-06 09:49:10,QUR-506,"Plutus (Mineral) Vanguard S","Hatikvah's Choice I High Tech Factory III",LTV-839,9000,dock,1
+2026-09-06 09:49:11,CDM-039,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,41220,leave,0
+2026-09-06 09:49:12,CIG-939,"Helios E S","The Reach Solar Power Plant II",QQD-318,0,dock,1
+2026-09-06 09:49:14,HTF-029,"Demeter Sentinel B","Mega Warf",XAL-423,9150,dock,1
+2026-09-06 09:49:15,SYW-764,"Helios E S","ARG Scanning Array Factory I",WQM-734,60,dock,1
+2026-09-06 09:49:16,NWO-018,"Vulture Sentinel Loop","Solar 44",SOO-767,15100,leave,0
+2026-09-06 09:49:17,WZP-426,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,11520,dock,1
+2026-09-06 09:49:19,EUZ-965,"Boa S","ARG Refined Goods Complex II",NLK-523,0,dock,1
+2026-09-06 09:49:20,QQB-578,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,3000,leave,0
+2026-09-06 09:49:20,WTE-007,"Demeter Sentinel B","Pontifex's Claim Field Coil Factory II",PRD-195,0,dock,1
+2026-09-06 09:49:21,ETN-356,"Helios E S","ARG Microchip Factory I",NVO-809,150,dock,1
+2026-09-06 09:49:22,DRQ-956,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:49:23,XLT-054,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:49:24,UDG-742,"Helios E S","TEL Medical Supply Factory II",MBK-129,400,dock,1
+2026-09-06 09:49:27,ZQL-206,"Plutus (Mineral) Sentinel","Holy Vision Scrap Processing Factory I",XMZ-138,0,leave,0
+2026-09-06 09:49:30,RLX-922,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,11520,dock,1
+2026-09-06 09:49:34,TQE-854,"Dolphin A","Hatikvah's Choice I Shipyard I",DFL-505,9195,dock,1
+2026-09-06 09:49:35,QZE-533,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,11520,dock,1
+2026-09-06 09:49:35,QUR-506,"Plutus (Mineral) Vanguard S","Hatikvah's Choice I High Tech Factory III",LTV-839,0,leave,0
+2026-09-06 09:49:36,YQC-359,"Crane E (Gas)","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,23940,leave,0
+2026-09-06 09:49:38,HTF-029,"Demeter Sentinel B","Mega Warf",XAL-423,0,leave,0
+2026-09-06 09:49:39,CIG-939,"Helios E S","The Reach Solar Power Plant II",QQD-318,10551,leave,0
+2026-09-06 09:49:40,SYW-764,"Helios E S","ARG Scanning Array Factory I",WQM-734,0,leave,0
+2026-09-06 09:49:41,KCC-965,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,13820,leave,0
+2026-09-06 09:49:42,WZP-426,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,0,leave,0
+2026-09-06 09:49:42,JQA-191,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:49:45,WTE-007,"Demeter Sentinel B","Pontifex's Claim Field Coil Factory II",PRD-195,9480,leave,0
+2026-09-06 09:49:46,ETN-356,"Helios E S","ARG Microchip Factory I",NVO-809,0,leave,0
+2026-09-06 09:49:47,UDG-742,"Helios E S","TEL Medical Supply Factory II",MBK-129,0,leave,0
+2026-09-06 09:49:47,DRQ-956,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:49:48,SUO-617,"Helios E S","ARG Hull Part Factory I",WQS-031,240,dock,1
+2026-09-06 09:49:51,GCE-642,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:49:54,RLX-922,"Plutus (Gas) Sentinel","Hatikvah's Choice I High Tech Factory IV",IVC-998,0,leave,0
+2026-09-06 09:49:59,QZE-533,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 09:49:59,TQE-854,"Dolphin A","Hatikvah's Choice I Shipyard I",DFL-505,0,leave,0
+2026-09-06 09:49:59,EUZ-965,"Boa S","ARG Refined Goods Complex II",NLK-523,7500,dock,1
+2026-09-06 09:49:59,RQE-628,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 09:50:01,TNE-965,"Boa S","Pontifex's Claim Hull Parts Factory I",ADZ-310,0,dock,1
+2026-09-06 09:50:07,OFW-036,"Demeter Sentinel B","Pontifex's Claim Hull Parts Factory I",ADZ-310,0,dock,1
+2026-09-06 09:50:07,JQA-191,"Plutus (Mineral) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:50:08,NBF-061,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,60300,dock,1
+2026-09-06 09:50:10,YDG-188,"Plutus (Mineral) Sentinel","Pontifex's Claim Engine Part Factory III",AQV-353,11520,dock,1
+2026-09-06 09:50:10,MBG-887,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,37260,leave,0
+2026-09-06 09:50:10,HZJ-030,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,480,dock,1
+2026-09-06 09:50:13,TEG-373,"Plutus (Mineral) Sentinel","Pontifex's Claim Hull Parts Factory I",ADZ-310,11520,dock,1
+2026-09-06 09:50:13,SUO-617,"Helios E S","ARG Hull Part Factory I",WQS-031,0,leave,0
+2026-09-06 09:50:14,CKQ-609,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,46980,leave,0
+2026-09-06 09:50:15,EUZ-965,"Boa S","ARG Refined Goods Complex II",NLK-523,7500,leave,0
+2026-09-06 09:50:15,FBB-871,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,35900,dock,1
+2026-09-06 09:50:15,GCE-642,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,11520,leave,0
+2026-09-06 09:50:16,QLJ-404,"Crane E (Gas) S","Holy Vision High Tech Factory III",VNT-966,39300,dock,1
+2026-09-06 09:50:16,PCG-127,"Plutus (Gas) Sentinel","Holy Vision RAW Trading Station I",HHY-794,0,dock,1
+2026-09-06 10:01:17,YDG-188,"Plutus (Mineral) Sentinel","Trinity Sanctum VII  RAW  Trading Station I",QRR-292,11520,leave,0
+2026-09-06 10:01:20,FBB-871,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,62120,leave,0
+2026-09-06 10:08:24,EMU-408,"Plutus (Gas) Sentinel","True Sight High Tech Factory I",EKD-477,0,leave,0
+2026-09-06 10:08:27,PYS-860,"Helios E S","Hatikvah's Choice I Scrap Processing Factory I",KNY-858,25500,dock,1
+2026-09-06 10:08:27,TQE-854,"Dolphin A","Hatikvah's Choice I Shipyard I",DFL-505,7695,dock,1
+2026-09-06 10:08:28,MME-708,"Plutus (Mineral) Sentinel","Pontifex's Claim Hull Parts Factory I",ADZ-310,0,leave,0
+2026-09-06 10:08:31,NIF-910,"Crane E (Mineral)","Holy Vision RAW Trading Station I",HHY-794,48780,dock,1
+2026-09-06 10:08:31,TBN-098,"Plutus (Mineral) Sentinel","Pontifex's Claim Hull Parts Factory I",ADZ-310,0,leave,0
+2026-09-06 10:08:31,JZI-967,"Plutus (Mineral) Sentinel","True Sight High Tech Factory I",EKD-477,0,dock,1
+2026-09-06 10:08:32,HTF-029,"Demeter Sentinel B","Mega Warf",XAL-423,9480,dock,1
+2026-09-06 10:08:35,SSZ-431,"Demeter Sentinel B","TEL Engine Part Factory I",EOZ-667,5835,leave,0
+2026-09-06 10:08:36,ASH-012,"Crane E (Gas)","Holy Vision RAW Trading Station I",HHY-794,46980,dock,1
