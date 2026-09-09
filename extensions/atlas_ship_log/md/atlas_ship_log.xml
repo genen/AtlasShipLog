@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   Atlas Ship Log
-  Version 173
   Created and copyright by Atlas Rand Gaming
   https://www.youtube.com/@atlasrandgaming
   Copyright (c) 2026 Atlas Rand Gaming. All rights reserved.
@@ -62,10 +61,26 @@
       </actions>
     </cue>
 
+    <cue name="OnReload" instantiate="true">
+      <conditions>
+        <check_any>
+          <event_cue_signalled cue="md.Setup.Start"/>
+          <event_game_loaded/>
+          <event_game_started/>
+        </check_any>
+      </conditions>
+      <actions>
+        <set_value name="md.atlas_ship_log.Hold.$on" exact="0"/>
+        <set_value name="md.atlas_ship_log.Hold.$booted" exact="0"/>
+        <reset_cue cue="md.atlas_ship_log.Boot"/>
+        <force_cue cue="md.atlas_ship_log.Boot"/>
+        <cancel_cue cue="this"/>
+      </actions>
+    </cue>
+
     <cue name="Boot" instantiate="true" namespace="this">
       <conditions>
-        <event_cue_signalled cue="md.Setup.Start"/>
-        <check_value value="not md.atlas_ship_log.Hold.$booted"/>
+        <event_cue_signalled/>
       </conditions>
       <actions>
         <run_actions ref="md.Simple_Menu_Options.Read_Value" result="$opt">
@@ -74,6 +89,9 @@
         <do_if value="($opt == 0) or ($opt == 1)">
           <set_value name="md.atlas_ship_log.Hold.$on" exact="$opt"/>
         </do_if>
+        <do_else>
+          <set_value name="md.atlas_ship_log.Hold.$on" exact="1"/>
+        </do_else>
         <set_value name="md.atlas_ship_log.Hold.$booted" exact="1"/>
         <set_value name="md.atlas_ship_log.Hold.$seen" exact="table[]"/>
         <set_value name="$who" exact="if @player.knownname then player.knownname else if @player.name then player.name else 'Player'"/>
@@ -158,7 +176,7 @@
             <set_value name="$kind" exact="'dock'"/>
             <set_value name="parent.$at.{$code}" exact="$stopcode"/>
             <set_value name="parent.$label.{$code}" exact="$stopname"/>
-            <set_value name="$blob" exact="$clock + ',' + $code + ',' + '"' + $shipname + '",' + '"' + $stopname + '",' + $stopcode + ',' + $vol + ',' + $kind + ',' + if $kind == 'dock' then 1 else 0"/>
+            <set_value name="$blob" exact="$clock + ',' + $code + ',' + '&quot;' + $shipname + '&quot;,' + '&quot;' + $stopname + '&quot;,' + $stopcode + ',' + $vol + ',' + $kind + ',' + if $kind == 'dock' then 1 else 0"/>
             <set_value name="$key" exact="$clock + '|' + $code + '|' + $kind + '|' + $stopcode"/>
             <do_if value="not md.atlas_ship_log.Hold.$seen.{$key}?">
               <set_value name="md.atlas_ship_log.Hold.$seen.{$key}" exact="1"/>
@@ -230,7 +248,7 @@
             <set_value name="$kind" exact="'leave'"/>
             <remove_value name="parent.$at.{$code}"/>
             <remove_value name="parent.$label.{$code}"/>
-            <set_value name="$blob" exact="$clock + ',' + $code + ',' + '"' + $shipname + '",' + '"' + $stopname + '",' + $stopcode + ',' + $vol + ',' + $kind + ',' + if $kind == 'dock' then 1 else 0"/>
+            <set_value name="$blob" exact="$clock + ',' + $code + ',' + '&quot;' + $shipname + '&quot;,' + '&quot;' + $stopname + '&quot;,' + $stopcode + ',' + $vol + ',' + $kind + ',' + if $kind == 'dock' then 1 else 0"/>
             <set_value name="$key" exact="$clock + '|' + $code + '|' + $kind + '|' + $stopcode"/>
             <do_if value="not md.atlas_ship_log.Hold.$seen.{$key}?">
               <set_value name="md.atlas_ship_log.Hold.$seen.{$key}" exact="1"/>

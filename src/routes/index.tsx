@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { SAMPLE_CSV } from "@/lib/mod/generate";
 import { downloadModZip, zipFilename } from "@/lib/mod/download";
-import { MOD_ID, MOD_NAME, MOD_VERSION_LABEL } from "@/lib/mod/types";
+import { MOD_NAME, MOD_VERSION_LABEL, WORKSHOP_ID } from "@/lib/mod/types";
 
 export const Route = createFileRoute("/")({ component: Home });
 
@@ -54,7 +54,7 @@ function Home() {
 
           <dl className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-lg bg-border shadow-[var(--shadow-border)] md:grid-cols-4">
             {[
-              ["Mod ID", MOD_ID],
+              ["Mod ID", WORKSHOP_ID],
               ["Game", "X4 7.00+ / 9.00"],
               ["Dependency", "None"],
               ["Save flag", "save=0, removable"],

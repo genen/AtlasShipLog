@@ -1,4 +1,4 @@
-Atlas Ship Log 1.73
+Atlas Ship Log 1.74
 ===================
 
 Created and copyright by Atlas Rand Gaming
@@ -13,4 +13,6 @@ Tracks player-owned S/M/L/XL ships only.
 Requires Steam launch option -scriptlogfiles.
 Starts a new CSV every 1000 dock/leave rows.
 Requires Sir Nukes Mod Support APIs (ws_2042901274).
+Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3797847100
 Extension Options: Enable Ship Log. Off pauses dock/leave rows. Saved on/off is read at Boot; CSV is ship rows only.
+Loading a save or starting a game pauses writes, resets Boot listeners, then starts a new session file.

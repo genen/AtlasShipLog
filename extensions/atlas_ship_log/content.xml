@@ -9,10 +9,11 @@
   id="ws_3797847100"
   name="Atlas Ship Log"
   author="Atlas Rand Gaming"
-  version="173"
+  version="174"
   date="2026-09-06"
   save="0"
   enabled="1"
+  sync="false"
   description="Logs player-owned ship dock and undock events to a CSV file.&#10;Created and copyright Atlas Rand Gaming.&#10;Requires Steam launch option -scriptlogfiles.">
   <dependency version="700"/>
   <dependency id="ws_2042901274" optional="false" name="Mod Support APIs"/>

@@ -5,6 +5,7 @@ import {
   MOD_NAME,
   MOD_VERSION,
   SN_APIS_ID,
+  WORKSHOP_ID,
   type GeneratedFile,
 } from "./types";
 
@@ -34,13 +35,14 @@ function contentXml() {
     "  Copyright (c) 2026 Atlas Rand Gaming. All rights reserved.",
     "-->",
     "<content",
-    '  id="' + MOD_ID + '"',
+    '  id="' + WORKSHOP_ID + '"',
     '  name="' + esc(MOD_NAME) + '"',
     '  author="' + esc(MOD_AUTHOR) + '"',
     '  version="' + String(MOD_VERSION) + '"',
     '  date="2026-09-06"',
     '  save="0"',
     '  enabled="1"',
+    '  sync="false"',
     '  description="' + description + '">',
     '  <dependency version="700"/>',
     '  <dependency id="' +
@@ -143,12 +145,34 @@ function mdXml() {
     "      </actions>",
     "    </cue>",
     "",
+    '    <cue name="OnReload" instantiate="true">',
+    "      <conditions>",
+    "        <check_any>",
+    '          <event_cue_signalled cue="md.Setup.Start"/>',
+    "          <event_game_loaded/>",
+    "          <event_game_started/>",
+    "        </check_any>",
+    "      </conditions>",
+    "      <actions>",
+    '        <set_value name="md.' +
+      MOD_ID +
+      '.Hold.$on" exact="0"/>',
+    '        <set_value name="md.' +
+      MOD_ID +
+      '.Hold.$booted" exact="0"/>',
+    '        <reset_cue cue="md.' +
+      MOD_ID +
+      '.Boot"/>',
+    '        <force_cue cue="md.' +
+      MOD_ID +
+      '.Boot"/>',
+    '        <cancel_cue cue="this"/>',
+    "      </actions>",
+    "    </cue>",
+    "",
     '    <cue name="Boot" instantiate="true" namespace="this">',
     "      <conditions>",
-    '        <event_cue_signalled cue="md.Setup.Start"/>',
-    '        <check_value value="not md.' +
-      MOD_ID +
-      '.Hold.$booted"/>',
+    "        <event_cue_signalled/>",
     "      </conditions>",
     "      <actions>",
     '        <run_actions ref="md.Simple_Menu_Options.Read_Value" result="$opt">',
@@ -159,6 +183,11 @@ function mdXml() {
       MOD_ID +
       '.Hold.$on" exact="$opt"/>',
     "        </do_if>",
+    "        <do_else>",
+    '          <set_value name="md.' +
+      MOD_ID +
+      '.Hold.$on" exact="1"/>',
+    "        </do_else>",
     '        <set_value name="md.' +
       MOD_ID +
       '.Hold.$booted" exact="1"/>',
@@ -412,7 +441,7 @@ function mdXml() {
 
 function readme() {
   return [
-    "Atlas Ship Log 1.73",
+    "Atlas Ship Log 1.74",
     "===================",
     "",
     "Created and copyright by Atlas Rand Gaming",
@@ -427,7 +456,9 @@ function readme() {
     "Requires Steam launch option -scriptlogfiles.",
     "Starts a new CSV every 1000 dock/leave rows.",
     "Requires Sir Nukes Mod Support APIs (ws_2042901274).",
+    "Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3797847100",
     "Extension Options: Enable Ship Log. Off pauses dock/leave rows. Saved on/off is read at Boot; CSV is ship rows only.",
+    "Loading a save or starting a game pauses writes, resets Boot listeners, then starts a new session file.",
     "",
   ].join("\n");
 }
