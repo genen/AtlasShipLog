@@ -11,10 +11,10 @@ export const WORKSHOP_URL =
 export const MOD_NAME = "Atlas Ship Log";
 export const MOD_VERSION = 175;
 export const MOD_VERSION_LABEL = "1.75";
-/** In-game confirmed-good builds. 1.64: player-name filename, no SafeName. 1.65: SafeName. 1.73: Enable Ship Log pause, Read_Value at Boot, Hold.$AtlasFile, $booted/$seen, no on/off CSV lines. Restore from src/lib/mod/v164/, v165/, v173/ or STABLE_atlas_ship_log_v1.*.zip */
-export const STABLE_VERSIONS = [164, 165, 173] as const;
-export const STABLE_VERSION = 173;
-export const STABLE_VERSION_LABEL = "1.73";
+/** In-game confirmed-good builds. 1.64: player-name filename, no SafeName. 1.65: SafeName. 1.73: Enable Ship Log pause. 1.75: delayed Boot after save-load reset, Hold.$reloading, ws_3797847100. Restore from src/lib/mod/v164/, v165/, v173/, v175/ or STABLE_atlas_ship_log_v1.*.zip */
+export const STABLE_VERSIONS = [164, 165, 173, 175] as const;
+export const STABLE_VERSION = 175;
+export const STABLE_VERSION_LABEL = "1.75";
 export const MOD_AUTHOR = "Atlas Rand Gaming";
 export const LOG_DIR = "AtlasShipLog";
 export const LOG_FILE_PREFIX = "AtlasShipLog_";
