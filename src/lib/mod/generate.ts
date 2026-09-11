@@ -142,6 +142,7 @@ function mdXml() {
     '    <cue name="Hold" namespace="this">',
     "      <actions>",
     '        <set_value name="$on" exact="1"/>',
+    '        <set_value name="$reloading" exact="0"/>',
     "      </actions>",
     "    </cue>",
     "",
@@ -154,18 +155,44 @@ function mdXml() {
     "        </check_any>",
     "      </conditions>",
     "      <actions>",
-    '        <set_value name="md.' +
+    '        <do_if value="md.' +
+      MOD_ID +
+      '.Hold.$reloading">',
+    '          <cancel_cue cue="this"/>',
+    "        </do_if>",
+    "        <do_else>",
+    '          <set_value name="md.' +
+      MOD_ID +
+      '.Hold.$reloading" exact="1"/>',
+    '          <set_value name="md.' +
       MOD_ID +
       '.Hold.$on" exact="0"/>',
-    '        <set_value name="md.' +
+    '          <set_value name="md.' +
       MOD_ID +
       '.Hold.$booted" exact="0"/>',
-    '        <reset_cue cue="md.' +
+    '          <reset_cue cue="md.' +
       MOD_ID +
       '.Boot"/>',
+    '          <signal_cue_instantly cue="md.' +
+      MOD_ID +
+      '.StartBoot"/>',
+    '          <cancel_cue cue="this"/>',
+    "        </do_else>",
+    "      </actions>",
+    "    </cue>",
+    "",
+    '    <cue name="StartBoot" instantiate="true">',
+    "      <conditions>",
+    "        <event_cue_signalled/>",
+    "      </conditions>",
+    '      <delay exact="0.5s"/>',
+    "      <actions>",
     '        <force_cue cue="md.' +
       MOD_ID +
       '.Boot"/>',
+    '        <set_value name="md.' +
+      MOD_ID +
+      '.Hold.$reloading" exact="0"/>',
     '        <cancel_cue cue="this"/>',
     "      </actions>",
     "    </cue>",
@@ -441,7 +468,7 @@ function mdXml() {
 
 function readme() {
   return [
-    "Atlas Ship Log 1.74",
+    "Atlas Ship Log 1.75",
     "===================",
     "",
     "Created and copyright by Atlas Rand Gaming",
@@ -458,7 +485,7 @@ function readme() {
     "Requires Sir Nukes Mod Support APIs (ws_2042901274).",
     "Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3797847100",
     "Extension Options: Enable Ship Log. Off pauses dock/leave rows. Saved on/off is read at Boot; CSV is ship rows only.",
-    "Loading a save or starting a game pauses writes, resets Boot listeners, then starts a new session file.",
+    "Loading a save pauses writes and resets Boot; Boot starts 0.5s later so reset_cue cannot kill the new listeners.",
     "",
   ].join("\n");
 }

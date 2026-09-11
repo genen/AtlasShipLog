@@ -9,8 +9,8 @@ export const WORKSHOP_ID = "ws_3797847100";
 export const WORKSHOP_URL =
   "https://steamcommunity.com/sharedfiles/filedetails/?id=3797847100";
 export const MOD_NAME = "Atlas Ship Log";
-export const MOD_VERSION = 174;
-export const MOD_VERSION_LABEL = "1.74";
+export const MOD_VERSION = 175;
+export const MOD_VERSION_LABEL = "1.75";
 /** In-game confirmed-good builds. 1.64: player-name filename, no SafeName. 1.65: SafeName. 1.73: Enable Ship Log pause, Read_Value at Boot, Hold.$AtlasFile, $booted/$seen, no on/off CSV lines. Restore from src/lib/mod/v164/, v165/, v173/ or STABLE_atlas_ship_log_v1.*.zip */
 export const STABLE_VERSIONS = [164, 165, 173] as const;
 export const STABLE_VERSION = 173;

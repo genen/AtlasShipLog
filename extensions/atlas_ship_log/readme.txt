@@ -1,4 +1,4 @@
-Atlas Ship Log 1.74
+Atlas Ship Log 1.75
 ===================
 
 Created and copyright by Atlas Rand Gaming
@@ -15,4 +15,4 @@ Starts a new CSV every 1000 dock/leave rows.
 Requires Sir Nukes Mod Support APIs (ws_2042901274).
 Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3797847100
 Extension Options: Enable Ship Log. Off pauses dock/leave rows. Saved on/off is read at Boot; CSV is ship rows only.
-Loading a save or starting a game pauses writes, resets Boot listeners, then starts a new session file.
+Loading a save pauses writes and resets Boot; Boot starts 0.5s later so reset_cue cannot kill the new listeners.
