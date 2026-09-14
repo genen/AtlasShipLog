@@ -1,4 +1,4 @@
-Atlas Ship Log 1.75
+Atlas Ship Log 1.76
 ===================
 
 Created and copyright by Atlas Rand Gaming
@@ -9,7 +9,7 @@ CSV: logs\AtlasShipLog\<player name>ShipLog_YYYY-MM-DD_HH-MM-SS.csv
 datetime,ship_id,ship_name,station_name,station_id,cargo_volume,action,docked
 docked is 1 on dock, 0 on leave.
 
-Tracks player-owned S/M/L/XL ships only.
+Tracks player-owned S/M/L/XL ships only. Skips XS and Defence/Defense Drones.
 Requires Steam launch option -scriptlogfiles.
 Starts a new CSV every 1000 dock/leave rows.
 Requires Sir Nukes Mod Support APIs (ws_2042901274).

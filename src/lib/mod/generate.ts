@@ -259,7 +259,7 @@ function mdXml() {
     '            <do_elseif value="@event.param2.isclass.ship and @event.param2.isplayerowned">',
     '              <set_value name="$boat" exact="event.param2"/>',
     "            </do_elseif>",
-    '            <do_if value="$boat and @$boat.idcode and (not @$boat.isclass.ship_xs)">',
+    '            <do_if value="$boat and @$boat.idcode and (not @$boat.isclass.ship_xs) and (not (@$boat.knownname == \'Defence Drone\')) and (not (@$boat.name == \'Defence Drone\')) and (not (@$boat.knownname == \'Defense Drone\')) and (not (@$boat.name == \'Defense Drone\'))">',
     "            <set_value name=\"$clock\" exact=\"player.systemtime.{'%Y-%m-%d %H:%M:%S'}\"/>",
     '            <set_value name="$code" exact="if @$boat.idcode then $boat.idcode else \'unknown\'"/>',
     '            <set_value name="$shipname" exact="if @$boat.knownname then $boat.knownname else if @$boat.name then $boat.name else \'unknown\'"/>',
@@ -365,7 +365,7 @@ function mdXml() {
     '            <do_elseif value="@event.param2.isclass.ship and @event.param2.isplayerowned">',
     '              <set_value name="$boat" exact="event.param2"/>',
     "            </do_elseif>",
-    '            <do_if value="$boat and @$boat.idcode and (not @$boat.isclass.ship_xs)">',
+    '            <do_if value="$boat and @$boat.idcode and (not @$boat.isclass.ship_xs) and (not (@$boat.knownname == \'Defence Drone\')) and (not (@$boat.name == \'Defence Drone\')) and (not (@$boat.knownname == \'Defense Drone\')) and (not (@$boat.name == \'Defense Drone\'))">',
     "            <set_value name=\"$clock\" exact=\"player.systemtime.{'%Y-%m-%d %H:%M:%S'}\"/>",
     '            <set_value name="$code" exact="if @$boat.idcode then $boat.idcode else \'unknown\'"/>',
     '            <set_value name="$shipname" exact="if @$boat.knownname then $boat.knownname else if @$boat.name then $boat.name else \'unknown\'"/>',
@@ -468,7 +468,7 @@ function mdXml() {
 
 function readme() {
   return [
-    "Atlas Ship Log 1.75",
+    "Atlas Ship Log 1.76",
     "===================",
     "",
     "Created and copyright by Atlas Rand Gaming",
@@ -479,7 +479,7 @@ function readme() {
     "datetime,ship_id,ship_name,station_name,station_id,cargo_volume,action,docked",
     "docked is 1 on dock, 0 on leave.",
     "",
-    "Tracks player-owned S/M/L/XL ships only.",
+    "Tracks player-owned S/M/L/XL ships only. Skips XS and Defence/Defense Drones.",
     "Requires Steam launch option -scriptlogfiles.",
     "Starts a new CSV every 1000 dock/leave rows.",
     "Requires Sir Nukes Mod Support APIs (ws_2042901274).",
